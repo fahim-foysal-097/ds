@@ -48,6 +48,42 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     },
     {
+      id: "fontfight",
+      title: "Font Fight",
+      category: "Web • Typography Comparison",
+      filterCategory: "web",
+      desc: "Compare typefaces across ten visual and usability challenges, and see how different fonts perform in practical reading and design tasks.",
+      tags: ["Fonts", "Typography", "Comparison", "Web"],
+      url: "https://fahimfoysal.pro.bd/font-fight",
+      github: "https://github.com/fahim-foysal-097",
+      icon: "ph-text-aa",
+      code: "NTR-FONT-USA",
+      specs: {
+        primary: "Web Typography / CSS",
+        compat: "Modern Browsers",
+        storage: "Interactive Challenges",
+        status: "10 Font Challenges"
+      }
+    },
+    {
+      id: "artgallery",
+      title: "ArtGallery",
+      category: "Web • Creative Showcase",
+      filterCategory: "web",
+      desc: "A minimalist static gallery portfolio showcasing digital illustrations, traditional ink artwork, and 3D concept renders with smooth transitions.",
+      tags: ["Web Design", "CSS3", "Gallery", "Art"],
+      url: "https://fahimfoysal.pro.bd/art-gallery",
+      github: "https://github.com/fahim-foysal-097",
+      icon: "ph-paint-brush-broad",
+      code: "NTR-ARTG-USA",
+      specs: {
+        primary: "Semantic HTML5 / CSS3",
+        compat: "Responsive All Devices",
+        storage: "Static CDN Assets",
+        status: "Curated Showcase"
+      }
+    },
+    {
       id: "lumen",
       title: "Lumen Screensaver",
       category: "Web • Screensaver Suite",
@@ -81,24 +117,6 @@ document.addEventListener("DOMContentLoaded", () => {
         compat: "Desktop & Tablet",
         storage: "Zero Dependencies",
         status: "Interactive STEM"
-      }
-    },
-    {
-      id: "artgallery",
-      title: "ArtGallery",
-      category: "Web • Creative Showcase",
-      filterCategory: "web",
-      desc: "A minimalist static gallery portfolio showcasing digital illustrations, traditional ink artwork, and 3D concept renders with smooth transitions.",
-      tags: ["Web Design", "CSS3", "Gallery", "Art"],
-      url: "https://fahimfoysal.pro.bd/art-gallery",
-      github: "https://github.com/fahim-foysal-097",
-      icon: "ph-paint-brush-broad",
-      code: "NTR-ARTG-USA",
-      specs: {
-        primary: "Semantic HTML5 / CSS3",
-        compat: "Responsive All Devices",
-        storage: "Static CDN Assets",
-        status: "Curated Showcase"
       }
     },
     {
@@ -153,6 +171,24 @@ document.addEventListener("DOMContentLoaded", () => {
         compat: "Linux / macOS / BSD",
         storage: "In-Memory AST / Env",
         status: "Core CLI Complete"
+      }
+    },
+    {
+      id: "worstwebsite",
+      title: "Worst Website Ever",
+      category: "Web • Experimental Design",
+      filterCategory: "web",
+      desc: "An intentionally badly designed website that turns poor design choices into the central experience.",
+      tags: ["HTML", "CSS", "Experimental", "Web"],
+      url: "https://fahimfoysal.pro.bd/the-worst-website",
+      github: "https://github.com/fahim-foysal-097",
+      icon: "ph-browsers",
+      code: "NTR-WRST-USA",
+      specs: {
+        primary: "HTML / CSS / JavaScript",
+        compat: "Modern Browsers",
+        storage: "Standalone Website",
+        status: "Intentionally Unusable"
       }
     },
     {
